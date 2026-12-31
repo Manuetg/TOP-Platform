@@ -8,3 +8,8 @@ generated/
 prisma/generated/
 tmp/
 temp/
+
+# Variables de entorno locales (no subir al repo)
+.env
+.env.*
+!.env.example
